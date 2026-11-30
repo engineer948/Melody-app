@@ -93,3 +93,22 @@ inclusion (~Feb 2027).
 ## 1.0.0 released (2026-11-26)
 
 Maintainer chose to release 1.0 now and leave the F-Droid resubmission for later (~Feb 2027).
+
+## After 1.0.0 (state on 2026-11-30)
+
+- v1.0.0 is out: https://github.com/engineer948/Melody-app/releases/tag/v1.0.0
+- Release workflow (`.github/workflows/release.yml`) now runs in order:
+  1. `release`: builds all APKs and publishes the release right away (~12 min);
+  2. `fdroid`: builds the universal APK in F-Droid's buildserver image (~12 min);
+  3. `fdroid-publish`: signs it with our key, checks the certificate and
+     replaces `melody-<version>.apk` and `SHA256SUMS.txt` in the same release.
+  Worked first time for 1.0.0.
+- The first 1.0.0 run failed three times at "Publish release" with HTTP 403
+  "Resource not accessible by integration" (cause unknown; the same file
+  worked for 0.31.0). A fresh dispatch worked. If it happens again: dispatch
+  a new run instead of re-running the old one.
+- Website: `docs/index.html` (+ `docs/screenshots/`), served by GitHub Pages
+  from branch `main`, folder `/docs`. The maintainer has to choose that once
+  in Settings -> Pages; not confirmed yet.
+- Still open: F-Droid resubmission (~Feb 2027, fdroiddata MR !58809 was
+  closed because the app was too young; recipe is ready and points at 1.0.0).
