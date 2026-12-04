@@ -37,6 +37,8 @@ No ads, no tracking, no account with us: your music, your server, your phone.
   you listened, never leaving the phone
 - 📤 Share songs as story pictures, 5–60 s clips or story videos
 - 🎧 Listen together with other users of your server
+- 🟢 Spotify sync (Premium): what you play in Melody is played along on
+  Spotify, so it counts in your Spotify history ([docs/SPOTIFY.md](docs/SPOTIFY.md))
 - 🔒 Built-in Tailscale: friends reach your server with an invite code,
   without the Tailscale app ([docs/TAILSCALE.md](docs/TAILSCALE.md))
 

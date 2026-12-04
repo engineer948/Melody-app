@@ -16,7 +16,7 @@ Melody has no account with us, no ads, no analytics and no tracking. Your listen
 
 ## Other services the app can contact
 
-Only when used: your own music servers; LRCLIB (lrclib.net) for lyrics, off by default; the radio-browser.info directory when you browse radio; Tailscale's coordination server when you join with an invite (optional); GitHub to look for new versions (not in the F-Droid build, and it can be turned off). Each has its own terms and privacy policy.
+Only when used: your own music servers; LRCLIB (lrclib.net) for lyrics, off by default; the radio-browser.info directory when you browse radio; Tailscale's coordination server when you join with an invite (optional); Spotify when you connect it (the title and artist of each song you play are searched there and the song is played on your Spotify account); GitHub to look for new versions (not in the F-Droid build, and it can be turned off). Each has its own terms and privacy policy.
 
 ## No warranty
 

@@ -1,0 +1,2 @@
+Melody 1.1
+New: Spotify sync (needs Spotify Premium). Connect your Spotify account in Settings → Spotify and every song you play, pause, skip or seek in Melody is played along on a Spotify device you choose, muted, so it counts in your Spotify history and statistics. Songs not on Spotify are skipped. Setup uses your own free Spotify developer app; the app guides you step by step.

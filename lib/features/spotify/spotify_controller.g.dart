@@ -136,7 +136,7 @@ final class SpotifyAccountProvider
   SpotifyAccount create() => SpotifyAccount();
 }
 
-String _$spotifyAccountHash() => r'dac680263375b7b78e7f206974f1536571e8af4e';
+String _$spotifyAccountHash() => r'137a6a31a72468504b826f512d5b9fa4704ec664';
 
 /// The connected Spotify account; null when not connected.
 

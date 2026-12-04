@@ -5,10 +5,9 @@ at the end of every session (see CLAUDE.md "Session handoff").
 
 ## Current state (2026-12-04)
 
-- `main` = `3f0877b`. Latest release: **v1.0.0+49**
-  (https://github.com/engineer948/Melody-app/releases/tag/v1.0.0).
-  Next release: 1.0.1+50 / 1.1.0+50.
-- Working tree clean; ~34k lines of Dart (without generated code).
+- Latest release: **v1.1.0+50** (Spotify sync). Previous: v1.0.0+49.
+  Next release: 1.1.1+51 / 1.2.0+51.
+- ~36k lines of Dart (without generated code), 445+ tests.
 - Sources offered: Jellyfin (main) and Navidrome / Subsonic. Emby, local
   files and radio are compiled in but hidden (`FeatureFlags`).
 - Features: library browsing, search, favourites, (smart) playlists + M3U,
@@ -18,8 +17,8 @@ at the end of every session (see CLAUDE.md "Session handoff").
   your life" (opt-in places/photos), song notes, share as story picture /
   clip / video, listen together (Jellyfin SyncPlay), built-in Tailscale
   with invite codes, configurable home shelves, settings search, What's
-  new card, welcome card, tablet/landscape layout, accessibility labels.
-- The maintainer is about to add a **new feature** (not described yet).
+  new card, welcome card, tablet/landscape layout, accessibility labels,
+  **Spotify sync** (1.1.0, see `docs/SPOTIFY.md`).
 
 ## Open items
 
@@ -32,6 +31,11 @@ at the end of every session (see CLAUDE.md "Session handoff").
 - Later (maintainer): song letters and house party back in a new form
   (removed in 0.29.0, commit `d30b802`).
 - Ideas not done: translations through Hosted Weblate.
+- **Spotify without Premium:** maintainer wants a way for free accounts
+  ("we will find another way later"). Known dead ends are listed in
+  `docs/SPOTIFY.md`. Spotify sync is untested against the real Spotify
+  API (no account here): ask the maintainer how it behaves on a phone.
+- Last.fm / ListenBrainz scrobbling was offered and declined for now.
 
 ## Release notes for whoever releases
 
@@ -44,8 +48,11 @@ at the end of every session (see CLAUDE.md "Session handoff").
   is flaky: re-run failed jobs.
 - Our signing cert SHA-256:
   `28a0ba96918e8a33a3f168b94a41611439b201f380f9e907129cf0504d6342c6`.
-- This cloud container has Go but **no Flutter**: install it or rely on CI
-  for `flutter analyze` / `flutter test`.
+- This cloud container has Go but **no Flutter**. It installs in ~2 min:
+  download `flutter_linux_3.47.9-stable.tar.xz` from
+  storage.googleapis.com/flutter_infra_release into the scratchpad, untar,
+  put `flutter/bin` on PATH, `git config --global --add safe.directory '*'`.
+- Maintainer prefers pushing straight to `main`, no pull requests.
 
 ## Maintainer
 
@@ -55,7 +62,9 @@ repository content English. Releases without asking once checks pass
 
 ## Session log (newest first, keep it short)
 
-- 2026-12-04: Reviewed the app after 1.0.0, wrote `docs/ARCHITECTURE.md`,
+- 2026-12-04 (2): Spotify sync (Premium, user's own Client ID, chosen
+  device muted); released 1.1.0.
+- 2026-12-04 (1): Reviewed the app after 1.0.0, wrote `docs/ARCHITECTURE.md`,
   replaced `newplan.md` with this file, added the handoff rule to
   CLAUDE.md. No code changes.
 - 2026-11-26 … 11-30: 1.0.0 released; release workflow swaps in the

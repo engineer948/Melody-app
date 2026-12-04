@@ -1,0 +1,2 @@
+Melody 1.1
+Yeni: Spotify sinxronu (Spotify Premium lazımdır). Ayarlar → Spotify-dan hesabını qoş; Melody-də çaldığın, dayandırdığın, keçdiyin və ya irəli çəkdiyin hər mahnı seçdiyin Spotify cihazında səssizcə birlikdə çalınır və Spotify tarixçənə və statistikana yazılır. Spotify-da olmayan mahnılar ötürülür. Quraşdırma öz pulsuz Spotify developer tətbiqinlə edilir; tətbiq addım-addım yol göstərir.
