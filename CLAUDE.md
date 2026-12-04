@@ -16,6 +16,16 @@
 - The maintainer may write to you in Turkish; answer in Turkish, but keep
   repository content English.
 
+## Session handoff (every session)
+
+- Start every session by reading `NEWCHAT.md` (state, open items) and
+  `docs/ARCHITECTURE.md` (code map) instead of re-reading the whole code.
+- **Before ending every session, update `NEWCHAT.md`**: current state
+  (`main` commit, latest release), what was done (one line in the session
+  log), open items and next steps. Commit it with the work.
+- If the structure changed (new folder, table, route, source, native
+  channel), update `docs/ARCHITECTURE.md` too.
+
 ## Releasing (standing instruction from the maintainer)
 
 When a change is finished and its checks pass, **do not ask**: push it to
