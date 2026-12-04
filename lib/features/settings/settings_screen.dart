@@ -92,6 +92,19 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       rows: const [PlaybackSection(), AutoDjSection()],
     ),
     (
+      title: l10n.spotifySection,
+      keywords: ['Spotify', l10n.spotifySync, l10n.spotifyDevice],
+      rows: [
+        ListTile(
+          leading: const Icon(Icons.sync),
+          title: Text(l10n.spotifySync),
+          subtitle: Text(l10n.spotifySettingsSubtitle),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap: () => context.push(AppRoutes.spotifyIn(context)),
+        ),
+      ],
+    ),
+    (
       title: l10n.settingsStreaming,
       keywords: [
         l10n.qualityPreset,

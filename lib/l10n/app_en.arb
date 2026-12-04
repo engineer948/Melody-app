@@ -1155,9 +1155,69 @@
   "settingsSearch": "Search settings",
   "settingsSearchEmpty": "No setting matches",
   "whatsNewTitle": "What's new in {version}",
-  "@whatsNewTitle": {"placeholders": {"version": {"type": "String"}}},
+  "@whatsNewTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "whatsNewDismiss": "Got it",
   "welcomeTitle": "Welcome to Melody",
   "welcomeBody": "Two quick choices; you can change both later in Settings.",
-  "welcomeDone": "Start listening"
+  "welcomeDone": "Start listening",
+  "spotifySection": "Spotify",
+  "spotifySync": "Play along on Spotify",
+  "spotifySyncBody": "Every song you play, pause, skip or seek in Melody is repeated on Spotify, so it counts in your Spotify history and statistics.",
+  "spotifySettingsSubtitle": "Repeat your listening on your Spotify account",
+  "spotifyRequirements": "Needs Spotify Premium and Spotify open on a device (a computer, the web player or another phone). Songs that are not on Spotify are skipped. Spotify may treat muted, automatic plays as unusual activity: use at your own risk.",
+  "spotifySetup": "Setup",
+  "spotifyStep1": "Open the Spotify developer dashboard, sign in and create an app.",
+  "spotifyOpenDashboard": "Open dashboard",
+  "spotifyStep2": "In the app, choose \"Web API\" and add this Redirect URI:",
+  "spotifyCopied": "Copied",
+  "spotifyCopy": "Copy",
+  "spotifyStep3": "Save, then copy the app's Client ID and paste it below.",
+  "spotifyClientId": "Client ID",
+  "spotifyClientIdNeeded": "Paste the Client ID first.",
+  "spotifyConnect": "Connect to Spotify",
+  "spotifyConnecting": "Allow access in the browser, then come back to Melody.",
+  "spotifyConnected": "Connected to Spotify",
+  "spotifyDisconnect": "Disconnect",
+  "spotifyPremium": "Premium",
+  "spotifyNotPremium": "This account is not Premium: Spotify does not allow controlling playback without it.",
+  "spotifyDevice": "Device that plays along",
+  "spotifyDeviceActive": "Whichever device is active",
+  "spotifyDevicesRefresh": "Refresh devices",
+  "spotifyNoDevices": "No device found. Open Spotify on a computer, the web player or another phone, then refresh.",
+  "spotifyMute": "Mute the Spotify device",
+  "spotifyMuteBody": "Sets its volume to 0 when a song starts, so you only hear Melody.",
+  "spotifyNowPlaying": "On Spotify: {title}",
+  "@spotifyNowPlaying": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "spotifyNotFound": "Not on Spotify: {title}",
+  "@spotifyNotFound": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "spotifyErrorSignedOut": "Signed out of Spotify. Connect again.",
+  "spotifyErrorPremium": "Spotify Premium is needed to control playback.",
+  "spotifyErrorNoDevice": "The Spotify device was not found. Open Spotify on it.",
+  "spotifyErrorVolume": "This device does not let its volume be changed: mute it yourself.",
+  "spotifyErrorRateLimited": "Spotify asked to slow down; trying again with the next song.",
+  "spotifyErrorNetwork": "No connection to Spotify.",
+  "spotifyErrorOther": "Spotify did not accept the command.",
+  "spotifyLoginDenied": "Access was not allowed.",
+  "spotifyLoginPortBusy": "Another app is using the sign-in port. Close it and try again.",
+  "spotifyLoginTimeout": "No answer from the browser. Try again.",
+  "spotifyLoginRejected": "Spotify refused the sign-in. Check the Client ID and the Redirect URI.",
+  "spotifyDonePage": "Melody is connected to Spotify. You can close this page and go back to Melody."
 }

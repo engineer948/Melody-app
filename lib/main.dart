@@ -22,6 +22,7 @@ import 'package:melody/player/history_recorder.dart';
 import 'package:melody/player/home_widget.dart';
 import 'package:melody/player/media_session.dart';
 import 'package:melody/player/player_controller.dart';
+import 'package:melody/player/spotify_mirror.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -64,6 +65,7 @@ Future<void> main() async {
       container
         ..read(playerControllerProvider)
         ..read(historyRecorderProvider)
+        ..read(spotifyMirrorProvider)
         ..read(autoQueueProvider),
     ),
   );

@@ -78,7 +78,7 @@ class SettingsBackup {
 
   /// Preferences that belong to this phone only and are never backed up
   /// or restored: Tailscale keys and node, device id, active account,
-  /// queue, unsent reports, guards.
+  /// queue, unsent reports, guards, Spotify song matches.
   static const _excludedPrefixes = [
     'tailnet.',
     'session.',
@@ -87,6 +87,7 @@ class SettingsBackup {
     'player.pendingReports',
     'melody.',
     'update.',
+    'spotify.matches',
   ];
 
   /// Whether the preference [key] is part of a backup.

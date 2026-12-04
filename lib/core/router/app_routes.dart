@@ -94,6 +94,10 @@ abstract final class AppRoutes {
   static String equalizerIn(BuildContext context) =>
       '${settingsIn(context)}/equalizer';
 
+  /// Spotify setup inside the current tab.
+  static String spotifyIn(BuildContext context) =>
+      '${settingsIn(context)}/spotify';
+
   /// Listening statistics inside the current tab.
   static String statsIn(BuildContext context) => '${_tab(context)}/stats';
 
