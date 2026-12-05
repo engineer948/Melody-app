@@ -3,7 +3,7 @@
 Read this first, then `docs/ARCHITECTURE.md` (code map). Update this file
 at the end of every session (see CLAUDE.md "Session handoff").
 
-## Current state (2026-12-04)
+## Current state (2026-12-05)
 
 - Latest release: **v1.1.0+50** (Spotify sync). Previous: v1.0.0+49.
   Next release: 1.1.1+51 / 1.2.0+51.
@@ -62,6 +62,9 @@ repository content English. Releases without asking once checks pass
 
 ## Session log (newest first, keep it short)
 
+- 2026-12-05: Website only (`docs/index.html`): darker light-mode accent
+  (#4166d9, text contrast now ≥ 4.5:1) and the privacy line now says other
+  services are contacted only when used. No app release (site-only change).
 - 2026-12-04 (2): Spotify sync (Premium, user's own Client ID, chosen
   device muted); released 1.1.0.
 - 2026-12-04 (1): Reviewed the app after 1.0.0, wrote `docs/ARCHITECTURE.md`,
