@@ -1,2 +1,0 @@
-Melody 1.1
-Yeni: Spotify senkronu (Spotify Premium gerekir). Ayarlar → Spotify'dan hesabını bağla; Melody'de çaldığın, duraklattığın, atladığın ya da sardığın her şarkı seçtiğin bir Spotify cihazında sessizce birlikte çalınır ve Spotify geçmişine ve istatistiklerine işlenir. Spotify'da olmayan şarkılar atlanır. Kurulum kendi ücretsiz Spotify geliştirici uygulamanla yapılır; uygulama adım adım yol gösterir.

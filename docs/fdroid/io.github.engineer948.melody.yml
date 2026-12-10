@@ -1,6 +1,6 @@
 AntiFeatures:
   NonFreeNet:
-    en-US: The optional built-in Tailscale node uses Tailscale's coordination server. The optional Spotify sync uses the Spotify Web API and needs Spotify Premium.
+    en-US: The optional built-in Tailscale node uses Tailscale's coordination server.
 Categories:
   - Multimedia
 License: MIT
@@ -16,9 +16,9 @@ Repo: https://github.com/engineer948/Melody-app.git
 Binaries: https://github.com/engineer948/Melody-app/releases/download/v%v/melody-%v.apk
 
 Builds:
-  - versionName: 1.1.0
-    versionCode: 50
-    commit: v1.1.0
+  - versionName: 1.1.1
+    versionCode: 51
+    commit: v1.1.1
     sudo:
       - apt-get update
       - apt-get install -y golang-go
@@ -48,5 +48,5 @@ AllowedAPKSigningKeys: 28a0ba96918e8a33a3f168b94a41611439b201f380f9e907129cf0504
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
 UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
-CurrentVersion: 1.1.0
-CurrentVersionCode: 50
+CurrentVersion: 1.1.1
+CurrentVersionCode: 51

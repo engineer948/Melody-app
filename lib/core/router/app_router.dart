@@ -24,7 +24,6 @@ import 'package:melody/features/settings/equalizer_screen.dart';
 import 'package:melody/features/settings/font_picker_screen.dart';
 import 'package:melody/features/settings/settings_screen.dart';
 import 'package:melody/features/shell/app_shell.dart';
-import 'package:melody/features/spotify/spotify_screen.dart';
 import 'package:melody/features/stats/life_screen.dart';
 import 'package:melody/features/stats/stats_screen.dart';
 import 'package:melody/features/stats/wrap_screen.dart';
@@ -63,7 +62,6 @@ List<RouteBase> _detailRoutes() => [
     routes: [
       _page('font', const FontPickerScreen()),
       _page('equalizer', const EqualizerScreen()),
-      _page('spotify', const SpotifyScreen()),
       _page('debug-sources', const DebugSourcesScreen()),
     ],
   ),

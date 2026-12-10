@@ -1,0 +1,2 @@
+Spotify sync has been removed. If you used it, its settings and sign-in are deleted from your phone on the first start.
+Everything else works as before: Jellyfin and Navidrome / Subsonic, offline downloads, synced lyrics and Android Auto.

@@ -1,0 +1,2 @@
+Spotify eşitleme kaldırıldı. Kullandıysan, ayarları ve oturumu ilk açılışta telefonundan silinir.
+Geri kalan her şey eskisi gibi çalışır: Jellyfin ve Navidrome / Subsonic, çevrimdışı indirmeler, eşzamanlı sözler ve Android Auto.

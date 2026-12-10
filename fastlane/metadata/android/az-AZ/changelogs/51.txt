@@ -1,0 +1,2 @@
+Spotify sinxronizasiyası silindi. İstifadə etmisənsə, ayarları və girişi ilk açılışda telefonundan silinir.
+Qalan hər şey əvvəlki kimi işləyir: Jellyfin və Navidrome / Subsonic, oflayn yükləmələr, sinxron sözlər və Android Auto.

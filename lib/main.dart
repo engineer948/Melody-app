@@ -7,6 +7,7 @@ import 'package:melody/app.dart';
 import 'package:melody/core/device/client_identity.dart';
 import 'package:melody/core/logging/app_logger.dart';
 import 'package:melody/core/settings/preferences.dart';
+import 'package:melody/core/settings/removed_features.dart';
 import 'package:melody/core/theme/font_licenses.dart';
 import 'package:melody/core/widgets/app_error_view.dart';
 import 'package:melody/data/db/app_database.dart';
@@ -22,7 +23,6 @@ import 'package:melody/player/history_recorder.dart';
 import 'package:melody/player/home_widget.dart';
 import 'package:melody/player/media_session.dart';
 import 'package:melody/player/player_controller.dart';
-import 'package:melody/player/spotify_mirror.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -34,6 +34,7 @@ Future<void> main() async {
   registerFontLicenses();
   registerGoLicenses();
   final preferences = await SharedPreferences.getInstance();
+  unawaited(RemovedFeatures.cleanUp(preferences));
   final database = AppDatabase();
   final accounts = await _loadAccounts(database);
   final version = await _loadVersion();
@@ -65,7 +66,6 @@ Future<void> main() async {
       container
         ..read(playerControllerProvider)
         ..read(historyRecorderProvider)
-        ..read(spotifyMirrorProvider)
         ..read(autoQueueProvider),
     ),
   );

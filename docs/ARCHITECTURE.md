@@ -42,12 +42,11 @@ lib/
   domain/              pure Dart: models and logic, no Flutter UI
     models/            media.dart (Track, Album, Artist...), server.dart
     repositories/      MusicSource (+ SourceCapabilities), ServerConnector
-    lyrics/ playlists/ recommendation/ share/ social/ stats/ spotify/
+    lyrics/ playlists/ recommendation/ share/ social/ stats/
   data/                implementations and storage
     db/                AppDatabase (drift, schemaVersion 4)
     sources/           jellyfin/ (main), subsonic/, emby/, local/,
                        radio/, lrclib/ (lyrics)
-    spotify/           Spotify sync: auth (PKCE), Web API, settings
     repositories/      source_factory, library_repository, catalog_cache,
                        account_store, token_store
     downloads/ history/ places/ dlna/ tailnet/ backup/
@@ -57,12 +56,11 @@ lib/
     play_queue, queue_store, stream_cache, auto_queue (Auto DJ)
     media_session (audio_service), media_browser (Android Auto tree),
     home_widget, carplay_bridge, history_recorder, playback_reporter
-    spotify_mirror     repeats playback on Spotify (docs/SPOTIFY.md)
     *_settings.dart    playback / streaming / listening settings,
                        quality_preset
   features/<name>/     UI per feature: screens, widgets, providers
     auth home library album artist genre playlist search player lyrics
-    downloads settings stats share social tailnet shell spotify
+    downloads settings stats share social tailnet shell
 ```
 
 Dependency direction: `features → player/data → domain → core`. Domain

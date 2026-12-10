@@ -3,11 +3,13 @@
 Read this first, then `docs/ARCHITECTURE.md` (code map). Update this file
 at the end of every session (see CLAUDE.md "Session handoff").
 
-## Current state (2026-12-05)
+## Current state (2026-12-10)
 
-- Latest release: **v1.1.0+50** (Spotify sync). Previous: v1.0.0+49.
-  Next release: 1.1.1+51 / 1.2.0+51.
-- ~36k lines of Dart (without generated code), 445+ tests.
+- Latest release: **v1.1.1+51** (Spotify sync removed). Previous: v1.0.0+49.
+  v1.1.0+50 (Spotify sync) was deleted from GitHub (release and tag) at the
+  maintainer's request; its code is still in git history (263f112, beada64).
+  Next release: 1.1.2+52 / 1.2.0+52.
+- ~36k lines of Dart (without generated code), 418 tests.
 - Sources offered: Jellyfin (main) and Navidrome / Subsonic. Emby, local
   files and radio are compiled in but hidden (`FeatureFlags`).
 - Features: library browsing, search, favourites, (smart) playlists + M3U,
@@ -17,8 +19,9 @@ at the end of every session (see CLAUDE.md "Session handoff").
   your life" (opt-in places/photos), song notes, share as story picture /
   clip / video, listen together (Jellyfin SyncPlay), built-in Tailscale
   with invite codes, configurable home shelves, settings search, What's
-  new card, welcome card, tablet/landscape layout, accessibility labels,
-  **Spotify sync** (1.1.0, see `docs/SPOTIFY.md`).
+  new card, welcome card, tablet/landscape layout, accessibility labels.
+- `RemovedFeatures.cleanUp` (lib/core/settings/removed_features.dart)
+  deletes Spotify leftovers (prefs + secure token) at startup.
 
 ## Open items
 
@@ -31,10 +34,8 @@ at the end of every session (see CLAUDE.md "Session handoff").
 - Later (maintainer): song letters and house party back in a new form
   (removed in 0.29.0, commit `d30b802`).
 - Ideas not done: translations through Hosted Weblate.
-- **Spotify without Premium:** maintainer wants a way for free accounts
-  ("we will find another way later"). Known dead ends are listed in
-  `docs/SPOTIFY.md`. Spotify sync is untested against the real Spotify
-  API (no account here): ask the maintainer how it behaves on a phone.
+- Spotify sync was removed for good in 1.1.1 (automated muted plays risk
+  breaking Spotify's terms against inflating play counts). Do not re-add.
 - Last.fm / ListenBrainz scrobbling was offered and declined for now.
 
 ## Release notes for whoever releases
@@ -62,6 +63,9 @@ repository content English. Releases without asking once checks pass
 
 ## Session log (newest first, keep it short)
 
+- 2026-12-10: Removed Spotify sync (code, docs, strings, tests; startup
+  cleanup of its data), deleted the v1.1.0 release and tag, released 1.1.1.
+  Wrote Reddit post drafts and a Jellyfin clients-page entry (in chat).
 - 2026-12-05: Website only (`docs/index.html`): darker light-mode accent
   (#4166d9, text contrast now ≥ 4.5:1) and the privacy line now says other
   services are contacted only when used. No app release (site-only change).
